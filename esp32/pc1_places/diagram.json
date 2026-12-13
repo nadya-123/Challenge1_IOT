@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "author": "Smart Parking - PC1 Places",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-hc-sr04", "id": "s1", "top": -100, "left": 250, "attrs": {} },
+    { "type": "wokwi-hc-sr04", "id": "s2", "top": 80, "left": 250, "attrs": {} },
+    { "type": "wokwi-led", "id": "r1", "top": -100, "left": 460, "attrs": { "color": "red" } },
+    { "type": "wokwi-led", "id": "g1", "top": -30, "left": 460, "attrs": { "color": "green" } },
+    { "type": "wokwi-led", "id": "r2", "top": 80, "left": 460, "attrs": { "color": "red" } },
+    { "type": "wokwi-led", "id": "g2", "top": 150, "left": 460, "attrs": { "color": "green" } }
+  ],
+  "connections": [
+    [ "esp:5", "s1:TRIG", "green", [] ], [ "esp:18", "s1:ECHO", "blue", [] ], [ "esp:3V3", "s1:VCC", "red", [] ], [ "esp:GND.1", "s1:GND", "black", [] ],
+    [ "esp:17", "s2:TRIG", "green", [] ], [ "esp:16", "s2:ECHO", "blue", [] ], [ "esp:3V3", "s2:VCC", "red", [] ], [ "esp:GND.1", "s2:GND", "black", [] ],
+    [ "esp:19", "r1:A", "red", [] ], [ "r1:C", "esp:GND.1", "black", [] ], [ "esp:21", "g1:A", "green", [] ], [ "g1:C", "esp:GND.1", "black", [] ],
+    [ "esp:22", "r2:A", "red", [] ], [ "r2:C", "esp:GND.1", "black", [] ], [ "esp:23", "g2:A", "green", [] ], [ "g2:C", "esp:GND.1", "black", [] ]
+  ],
+  "dependencies": {}
+}
