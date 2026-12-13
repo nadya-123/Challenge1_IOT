@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Smart Parking",
+    "slug": "smart-parking-rn",
+    "scheme": "smartparking",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true }
+  }
+}
